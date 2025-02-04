@@ -1,5 +1,3 @@
-# 🏈 Nation Fast Food League (NFFL) - Rules & Structure 🍔🔥  
-
 Welcome to the **NFFL**, a custom football league where **fast food chains battle it out for supremacy!** 🚀  
 
 ---
