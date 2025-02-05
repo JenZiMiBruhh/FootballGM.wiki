@@ -1,5 +1,3 @@
-# 🎭 **NFFL Custom QBs & Player Profiles** 🏆🔥  
-
 Every team in the **NFFL** has a **star QB** that embodies their fast-food brand!  
 
 ---
